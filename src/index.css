@@ -1184,3 +1184,41 @@ a {
     font-size: clamp(3.2rem, 16vw, 5.2rem);
   }
 }
+
+
+.hero-chip-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.hero-chip-attached {
+  z-index: 5;
+  padding: 0.78rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  backdrop-filter: blur(18px) saturate(1.25);
+  box-shadow:
+    0 18px 34px -20px rgba(30, 64, 175, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.hero-chip-attached b {
+  display: block;
+  color: var(--ink);
+  font-size: 0.82rem;
+  letter-spacing: -0.01em;
+}
+
+.hero-chip-attached .float-chip {
+  display: block;
+}
+
+@media (max-width: 1023px) {
+  .hero-chip-layer {
+    display: none;
+  }
+}
