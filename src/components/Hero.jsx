@@ -42,7 +42,7 @@ export default function Hero() {
         <div className="grid lg:grid-cols-[1.05fr_0.95fr] items-center gap-10 lg:gap-6">
           <div className="relative z-10">
             <motion.span
-              className={\`label \${site.available ? 'live' : ''}\`}
+              className={`label ${site.available ? 'live' : ''}`}
               {...fade(0)}
             >
               {hero.badge}
@@ -161,9 +161,9 @@ export default function Hero() {
                     <div
                       className="float-chip"
                       style={{
-                        '--dur': \`\${dur}s\`,
-                        '--delay': \`\${delay}s\`,
-                        '--rot': \`\${rot}deg\`,
+                        '--dur': `${dur}s`,
+                        '--delay': `${delay}s`,
+                        '--rot': `${rot}deg`,
                       }}
                     >
                       <b>{c.text}</b>
