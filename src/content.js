@@ -44,7 +44,7 @@ export const hero = {
   title: 'Samir',
   titleAccent: 'the creator',
   subtitle:
-    'монтирую reels, которые досматривают до конца, – и помогаю экспертам и блогерам усиливать личный бренд через видео.',
+    'монтирую reels и подкасты с характером, ритмом и чистым звуком – чтобы твою историю досматривали до конца.',
   primary: { label: 'смотреть работы', href: '#works' },
   secondary: { label: 'написать в telegram', href: site.telegram },
   stats: [
