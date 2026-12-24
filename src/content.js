@@ -40,9 +40,9 @@ export const nav = [
 /*  ГЛАВНЫЙ ЭКРАН                                                      */
 /* ------------------------------------------------------------------ */
 export const hero = {
-  badge: 'available for work · монтаж reels',
-  title: 'кадр за кадром,',
-  titleAccent: 'история за историей',
+  badge: 'available for work · video creator',
+  title: 'samir',
+  titleAccent: 'the creator',
   subtitle:
     'монтирую reels, которые досматривают до конца, – и помогаю экспертам и блогерам усиливать личный бренд через видео.',
   primary: { label: 'смотреть работы', href: '#works' },
@@ -54,9 +54,9 @@ export const hero = {
   ],
   // плавающие плашки вокруг ферзя
   chips: [
-    { text: 'reels 9:16', sub: 'основной формат' },
-    { text: 'sound design', sub: 'ритм и акценты' },
-    { text: 'podcast 16:9', sub: '+ нарезка на reels' },
+    { text: 'reels · 9:16', sub: 'короткие истории' },
+    { text: 'sound design', sub: 'ритм и характер' },
+    { text: 'podcast · 16:9', sub: 'один выпуск – много контента' },
   ],
 }
 
