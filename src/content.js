@@ -41,7 +41,7 @@ export const nav = [
 /* ------------------------------------------------------------------ */
 export const hero = {
   badge: 'available for work · video creator',
-  title: 'samir',
+  title: 'Samir',
   titleAccent: 'the creator',
   subtitle:
     'монтирую reels, которые досматривают до конца, – и помогаю экспертам и блогерам усиливать личный бренд через видео.',
