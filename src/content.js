@@ -54,9 +54,9 @@ export const hero = {
   ],
   // плавающие плашки вокруг ферзя
   chips: [
-    { text: 'reels · 9:16', sub: 'короткие истории' },
-    { text: 'sound design', sub: 'ритм и характер' },
-    { text: 'podcast · 16:9', sub: 'один выпуск – много контента' },
+    { text: 'reels · 9:16' },
+    { text: 'sound design' },
+    { text: 'podcast · 16:9' },
   ],
 }
 
