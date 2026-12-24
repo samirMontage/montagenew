@@ -1019,3 +1019,168 @@ a {
     scroll-behavior: auto;
   }
 }
+
+
+/* ------------------------------------------------------------------ */
+/*  HERO REDESIGN                                                      */
+/* ------------------------------------------------------------------ */
+.hero-section {
+  min-height: min(900px, 100vh);
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  max-width: 760px;
+}
+
+.btn-lg {
+  min-height: 54px;
+  padding: 1.05rem 1.7rem;
+}
+
+.hero-visual {
+  isolation: isolate;
+}
+
+.hero-frame {
+  position: absolute;
+  z-index: 2;
+  inset: 5% 10% 5% 11%;
+  padding: 14px;
+  border-radius: 36px;
+  transform: rotate(2deg);
+  box-shadow:
+    0 42px 90px -44px rgba(30, 64, 175, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.hero-frame-top,
+.hero-frame-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 8px 12px;
+  color: var(--ink-3);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-frame-label {
+  color: var(--accent);
+}
+
+.hero-portrait-shell {
+  position: relative;
+  min-height: 450px;
+  height: calc(100% - 70px);
+  overflow: hidden;
+  border-radius: 26px;
+  background: #dce5f2;
+}
+
+.hero-portrait-shell img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.hero-portrait-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.02) 45%, rgba(15, 23, 42, 0.72) 100%),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.15), transparent 45%);
+}
+
+.hero-portrait-name {
+  position: absolute;
+  left: 22px;
+  bottom: 20px;
+  color: #fff;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.9;
+}
+
+.hero-frame-bottom {
+  padding: 12px 8px 3px;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+}
+
+.hero-frame-dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 5px rgba(34, 197, 94, 0.12);
+}
+
+.hero-visual .hero-glow {
+  z-index: 0;
+  inset: 8% -10% -8% -8%;
+}
+
+.hero-visual .hero-chip {
+  z-index: 4;
+}
+
+.hero-mobile-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 24px 50px -30px rgba(30, 64, 175, 0.35);
+}
+
+.hero-mobile-card img {
+  width: 96px;
+  height: 112px;
+  border-radius: 18px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.hero-mobile-card-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-mobile-card-copy .label {
+  font-size: 0.72rem;
+}
+
+.hero-mobile-card-copy strong {
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+}
+
+@media (max-width: 1023px) {
+  .hero-section {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 639px) {
+  .hero-actions .btn-lg {
+    flex: 1 1 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(3.2rem, 16vw, 5.2rem);
+  }
+}
