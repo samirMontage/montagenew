@@ -4,6 +4,8 @@ import { PlayIcon } from './Logo.jsx'
 
 const isTouch = () => typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches
 
+let activeTouchVideo = null
+
 /**
  * Карточка видео (как у maploy): в покое приглушена, при наведении оживает
  * и играет без звука, по клику открывается модалка со звуком.
@@ -17,6 +19,13 @@ const VideoCard = forwardRef(function VideoCard({ item, onOpen, horizontal = fal
   const play = () => {
     const v = vref.current
     if (!v) return
+    if (touch && activeTouchVideo && activeTouchVideo !== v) {
+      activeTouchVideo.pause()
+      try {
+        activeTouchVideo.currentTime = 0
+      } catch {}
+    }
+    if (touch) activeTouchVideo = v
     v.muted = true
     const p = v.play()
     if (p && p.catch) p.catch(() => {})
@@ -25,6 +34,7 @@ const VideoCard = forwardRef(function VideoCard({ item, onOpen, horizontal = fal
     const v = vref.current
     if (!v) return
     v.pause()
+    if (touch && activeTouchVideo === v) activeTouchVideo = null
     try {
       v.currentTime = 0
     } catch {}
@@ -76,7 +86,7 @@ const VideoCard = forwardRef(function VideoCard({ item, onOpen, horizontal = fal
           muted
           loop
           playsInline
-          preload="metadata"
+          preload={touch ? "none" : "metadata"}
           disablePictureInPicture
         />
         <div className="vdim" />
